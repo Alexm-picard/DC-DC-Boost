@@ -1,0 +1,2 @@
+# GitHub Linguist has no SPICE language and labels .sp netlists as SourcePawn.
+*.sp linguist-language=Text
